@@ -1,0 +1,10 @@
+[
+	"hbm:flowing_rad_lava_fluid",
+	"hbm:flowing_volcanic_lava_fluid",
+	"hbm:rad_lava_fluid",
+	"hbm:volcanic_lava_fluid",
+	"lycanitesmobs:moglava",
+	"lycanitesmobs:moglava_flowing",
+	"minecraft:flowing_lava",
+	"minecraft:lava"
+]

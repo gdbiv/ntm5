@@ -1,0 +1,23 @@
+[
+	"hbm:dirt_dead",
+	"hbm:dirt_oily",
+	"hbm:moon_turf",
+	"hbm:sand_dirty",
+	"hbm:sand_dirty_red",
+	"hbm:waste_earth",
+	"minecraft:dirt",
+	"minecraft:grass_block",
+	"minecraft:mycelium",
+	"minecraft:sand",
+	"ntmspace:duna_sands",
+	"ntmspace:eve_rock",
+	"ntmspace:eve_silt",
+	"ntmspace:ike_regolith",
+	"ntmspace:ike_stone",
+	"ntmspace:laythe_silt",
+	"ntmspace:minmus_smooth",
+	"ntmspace:moho_regolith",
+	"ntmspace:rubber_grass",
+	"ntmspace:rubber_silt",
+	"ntmspace:vinyl_sand"
+]

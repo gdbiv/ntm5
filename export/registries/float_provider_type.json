@@ -1,0 +1,6 @@
+{
+	"minecraft:clamped_normal": "net.minecraft.util.valueproviders.FloatProviderType$$Lambda$2631/0x0000000800b59200",
+	"minecraft:uniform": "net.minecraft.util.valueproviders.FloatProviderType$$Lambda$2631/0x0000000800b59200",
+	"minecraft:constant": "net.minecraft.util.valueproviders.FloatProviderType$$Lambda$2631/0x0000000800b59200",
+	"minecraft:trapezoid": "net.minecraft.util.valueproviders.FloatProviderType$$Lambda$2631/0x0000000800b59200"
+}

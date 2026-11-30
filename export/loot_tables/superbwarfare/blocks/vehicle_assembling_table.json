@@ -1,0 +1,40 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "superbwarfare:blocks/vehicle_assembling_table",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"conditions": [
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "superbwarfare:vehicle_assembling_table",
+									"properties": {
+										"block_part": "flb"
+									}
+								}
+							],
+							"name": "superbwarfare:vehicle_assembling_table"
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:air"
+						}
+					]
+				}
+			]
+		}
+	],
+	"functions": [
+		{
+			"function": "minecraft:explosion_decay"
+		}
+	]
+}

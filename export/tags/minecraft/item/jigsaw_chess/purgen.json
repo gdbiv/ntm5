@@ -1,0 +1,8 @@
+[
+	"jigsaw_chess:purgen_elephant",
+	"jigsaw_chess:purgen_horse",
+	"jigsaw_chess:purgen_king",
+	"jigsaw_chess:purgen_pawn",
+	"jigsaw_chess:purgen_queen",
+	"jigsaw_chess:purgen_tower"
+]

@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "superbwarfare:chests/ancient_cpu",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 1.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"quality": 1,
+					"name": "superbwarfare:ancient_cpu"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:random_chance",
+					"chance": 0.4
+				}
+			]
+		}
+	]
+}

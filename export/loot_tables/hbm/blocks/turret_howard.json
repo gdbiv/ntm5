@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/turret_howard",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:turret_howard"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

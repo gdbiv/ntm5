@@ -1,0 +1,395 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 1.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"buff\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 1.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"clay\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool2",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"stone\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool3",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"iron\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool4",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 8.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"silver\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool5",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 8.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"gold\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool6",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:circuit_capacitor"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"gold\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool7",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 16.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"desh\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool8",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:circuit_capacitor"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"desh\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool9",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 32.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"schrab\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool10",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_cobalt"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"schrab\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool11",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:circuit_advanced"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"schrab\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool12",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 1.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_starmetal"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"nbt": "{siegeTier:\"dnt\"}"
+					},
+					"entity": "this"
+				},
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,111 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 40,
+					"name": "hbm:defuser"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 30,
+					"name": "hbm:screwdriver"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 40,
+					"name": "hbm:canteen_vodka"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 30,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:casing_small_steel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 40,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:casing_small"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 40,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:casing_buckshot"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 40,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 5.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:canned_conserve_beef"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:taurun_helmet"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:taurun_plate"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:taurun_legs"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:taurun_boots"
+				}
+			]
+		}
+	]
+}

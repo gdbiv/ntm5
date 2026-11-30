@@ -1,0 +1,159 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 6.0,
+								"max": 16.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_desh"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 5.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:powder_power"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:sat_chip"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 5.0,
+								"max": 9.0
+							},
+							"add": false
+						}
+					],
+					"name": "minecraft:diamond"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_nuke_standard"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_container"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 2.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:grenade_universal"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:grenade_universal"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 26.0,
+								"max": 42.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:powder_yellowcake"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:gun_heavy_revolver"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 18.0,
+								"max": 32.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:circuit_chip"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 6.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:circuit_basic"
+				}
+			]
+		}
+	]
+}

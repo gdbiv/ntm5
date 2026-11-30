@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/radio_autocal",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:radio_autocal"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

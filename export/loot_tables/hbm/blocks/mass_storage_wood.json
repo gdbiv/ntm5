@@ -1,0 +1,45 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/mass_storage_wood",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:copy_name",
+							"source": "block_entity"
+						},
+						{
+							"function": "minecraft:copy_nbt",
+							"source": "block_entity",
+							"ops": [
+								{
+									"source": "CarriedData",
+									"target": "BlockEntityTag.CarriedData",
+									"op": "replace"
+								}
+							]
+						},
+						{
+							"function": "minecraft:copy_nbt",
+							"source": "block_entity",
+							"ops": [
+								{
+									"source": "inventory.Items",
+									"target": "BlockEntityTag.inventory.Items",
+									"op": "replace"
+								}
+							]
+						}
+					],
+					"name": "hbm:mass_storage_wood"
+				}
+			]
+		}
+	]
+}

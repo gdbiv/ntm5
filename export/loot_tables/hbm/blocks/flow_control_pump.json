@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/flow_control_pump",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:flow_control_pump"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

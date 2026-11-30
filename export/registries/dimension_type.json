@@ -1,0 +1,19 @@
+{
+	"minecraft:overworld": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:duna": "net.minecraft.world.level.dimension.DimensionType",
+	"minecraft:overworld_caves": "net.minecraft.world.level.dimension.DimensionType",
+	"minecraft:the_end": "net.minecraft.world.level.dimension.DimensionType",
+	"minecraft:the_nether": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:thatmo": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:minmus": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:ike": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:dres": "net.minecraft.world.level.dimension.DimensionType",
+	"ae2:spatial_storage": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:orbit": "net.minecraft.world.level.dimension.DimensionType",
+	"lostcities:lostcity": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:eve": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:tekto": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:moho": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:laythe": "net.minecraft.world.level.dimension.DimensionType",
+	"ntmspace:mun": "net.minecraft.world.level.dimension.DimensionType"
+}

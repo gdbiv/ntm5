@@ -1,0 +1,177 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_uranium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_th232"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_uranium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_mox_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_thorium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 2.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:billet_ra226be"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:billet_beryllium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:nugget_u233"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:nugget_uranium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:rod_zirnox_empty"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_graphite"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:pile_rod_mk2_nu"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:pile_rod_mk2_ra226be"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:pile_rod_mk2_waste"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:reacher"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:screwdriver"
+				}
+			]
+		}
+	]
+}

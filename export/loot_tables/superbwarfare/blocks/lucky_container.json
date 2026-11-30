@@ -1,0 +1,40 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "superbwarfare:blocks/lucky_container",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:lucky_container"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			],
+			"functions": [
+				{
+					"function": "minecraft:copy_nbt",
+					"source": "block_entity",
+					"ops": [
+						{
+							"source": "Location",
+							"target": "BlockEntityTag.Location",
+							"op": "replace"
+						},
+						{
+							"source": "Icon",
+							"target": "BlockEntityTag.Icon",
+							"op": "replace"
+						}
+					]
+				}
+			]
+		}
+	]
+}

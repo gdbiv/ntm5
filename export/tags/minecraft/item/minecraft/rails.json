@@ -1,0 +1,10 @@
+[
+	"hbm:rail_booster",
+	"hbm:rail_highspeed",
+	"hbm:rail_narrow",
+	"hbm:rail_wood",
+	"minecraft:activator_rail",
+	"minecraft:detector_rail",
+	"minecraft:powered_rail",
+	"minecraft:rail"
+]

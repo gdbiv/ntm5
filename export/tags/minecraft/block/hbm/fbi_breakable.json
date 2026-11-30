@@ -1,0 +1,20 @@
+[
+	"#minecraft:wooden_doors",
+	"#minecraft:wooden_trapdoors",
+	"hbm:crate_iron?",
+	"hbm:crate_steel?",
+	"hbm:machine_chemical_factory?",
+	"hbm:machine_chemical_plant?",
+	"hbm:machine_chungus?",
+	"hbm:machine_crystallizer?",
+	"hbm:machine_cyclotron?",
+	"hbm:machine_diesel?",
+	"hbm:machine_epress?",
+	"hbm:machine_industrial_turbine?",
+	"hbm:machine_press?",
+	"hbm:machine_purex?",
+	"hbm:machine_rtg_grey?",
+	"minecraft:chest",
+	"minecraft:iron_door",
+	"minecraft:trapped_chest"
+]

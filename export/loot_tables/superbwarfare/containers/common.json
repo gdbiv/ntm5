@@ -1,0 +1,151 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "superbwarfare:containers/common",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:epic_material_pack"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:cemented_carbide_block"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "minecraft:experience_bottle"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rare_material_pack"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:common_material_pack"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 14,
+					"name": "superbwarfare:steel_block"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "minecraft:gold_block"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 64.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:handgun_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 64.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rifle_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 32.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:shotgun_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 32.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:sniper_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 16.0,
+							"add": false
+						}
+					],
+					"name": "superbwarfare:heavy_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 30,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": 9.0,
+							"add": false
+						}
+					],
+					"name": "minecraft:coal_block"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"weight": 40,
+					"name": "superbwarfare:special/common/flags"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"weight": 50,
+					"name": "superbwarfare:special/common/blueprints"
+				}
+			]
+		}
+	]
+}

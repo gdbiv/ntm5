@@ -1,0 +1,61 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 100,
+					"name": "hbm:gun_light_revolver"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 100,
+					"name": "hbm:gun_henry"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 100,
+					"name": "hbm:gun_maresleg"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 100,
+					"name": "hbm:gun_greasegun"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 50,
+					"name": "hbm:gun_carbine"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 50,
+					"name": "hbm:gun_heavy_revolver"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:gun_panzerschreck"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "hbm:gun_fliegerfaust"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:gun_double_barrel"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:gun_n_i_4_n_i"
+				}
+			]
+		}
+	]
+}

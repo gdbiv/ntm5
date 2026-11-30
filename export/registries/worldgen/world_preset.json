@@ -1,0 +1,10 @@
+{
+	"minecraft:normal": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"ntmspace:martian": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"minecraft:large_biomes": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"minecraft:flat": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"minecraft:debug_all_block_states": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"minecraft:amplified": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"minecraft:single_biome_surface": "net.minecraft.world.level.levelgen.presets.WorldPreset",
+	"the_lost_city:cities_only": "net.minecraft.world.level.levelgen.presets.WorldPreset"
+}

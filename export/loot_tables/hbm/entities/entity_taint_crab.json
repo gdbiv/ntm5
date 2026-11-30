@@ -1,0 +1,70 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 0.0,
+								"max": 2.0
+							},
+							"add": false
+						},
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 0.0,
+								"max": {
+									"type": "golemcore:looting",
+									"player_only": true
+								}
+							},
+							"add": true
+						}
+					],
+					"name": "hbm:coil_copper"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:coil_magnetized_tungsten"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:killed_by_player"
+				},
+				{
+					"condition": "minecraft:value_check",
+					"value": {
+						"type": "minecraft:uniform",
+						"min": 0.0,
+						"max": 199.0
+					},
+					"range": {
+						"max": {
+							"type": "golemcore:looting",
+							"add": 4,
+							"player_only": true
+						}
+					}
+				}
+			]
+		}
+	]
+}

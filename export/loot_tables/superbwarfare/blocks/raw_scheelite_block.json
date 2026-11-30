@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "superbwarfare:blocks/raw_scheelite_block",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:raw_scheelite_block"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

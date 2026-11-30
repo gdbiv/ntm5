@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/plant_flower_foxglove",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:plant_flower_foxglove"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

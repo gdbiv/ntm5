@@ -1,0 +1,83 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 5.0,
+								"max": {
+									"type": "golemcore:looting",
+									"factor": 2,
+									"add": 10
+								}
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:crystal_gold"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:killed_by_player"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:crystal_gold"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:inverted",
+					"term": {
+						"condition": "minecraft:killed_by_player"
+					}
+				}
+			]
+		},
+		{
+			"name": "pool2",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:tag",
+					"name": "minecraft:creeper_drop_music_discs",
+					"expand": true
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:entity_properties",
+					"predicate": {
+						"type": "#minecraft:skeletons"
+					},
+					"entity": "killer"
+				}
+			]
+		}
+	]
+}

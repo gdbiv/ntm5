@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "ntmspace:blocks/machine_htrf4",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "ntmspace:machine_htrf4"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

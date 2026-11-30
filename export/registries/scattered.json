@@ -1,0 +1,11 @@
+{
+	"lostcities:highway_restaurant": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lcmt:highway_billboard": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lostcities:cabin": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lostcities:highway_gas_station": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lcmt:highway_restaurant": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lostcities:oilrig": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lcmt:cabin": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lcmt:highway_gas_station": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE",
+	"lostcities:radiotower": "mcjty.lostcities.worldgen.lost.regassets.ScatteredRE"
+}

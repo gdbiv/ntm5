@@ -1,0 +1,16 @@
+[
+	"hbm:ore_nether_sulfur",
+	"hbm:ore_sulfur",
+	"hbm:ore_sulfur_deepslate",
+	"hbm:stone_resource_sulfur",
+	"ntmspace:ore_sulfur",
+	"ntmspace:ore_sulfur_dres",
+	"ntmspace:ore_sulfur_duna",
+	"ntmspace:ore_sulfur_eve",
+	"ntmspace:ore_sulfur_ike",
+	"ntmspace:ore_sulfur_laythe",
+	"ntmspace:ore_sulfur_minmus",
+	"ntmspace:ore_sulfur_moho",
+	"ntmspace:ore_sulfur_mun",
+	"ntmspace:ore_sulfur_tekto"
+]

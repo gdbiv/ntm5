@@ -1,0 +1,127 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "superbwarfare:special/common/blueprints",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "superbwarfare:glock_17_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "superbwarfare:mp_443_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "superbwarfare:m_1911_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "superbwarfare:marlin_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "superbwarfare:taser_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:glock_18_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:ak_47_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:qbz_95_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:sks_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:mosin_nagant_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:m_870_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:m_79_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:bocek_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:trachelium_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:vector_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:devotion_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:m_98b_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "superbwarfare:awm_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:aa_12_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:ntw_20_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:minigun_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:javelin_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:mk_42_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:mle_1934_blueprint"
+				}
+			]
+		}
+	]
+}

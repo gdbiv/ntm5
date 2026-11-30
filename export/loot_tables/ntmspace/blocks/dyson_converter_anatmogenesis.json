@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "ntmspace:blocks/dyson_converter_anatmogenesis",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "ntmspace:dyson_converter_anatmogenesis"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

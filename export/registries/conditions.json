@@ -1,0 +1,10 @@
+{
+	"lostcities:easymobs": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lcmt:center_loot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lostcities:hardmobs": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lcmt:town_loot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lcmt:library_loot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lostcities:chestloot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lcmt:factory_loot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE",
+	"lcmt:shopping_loot": "mcjty.lostcities.worldgen.lost.regassets.ConditionRE"
+}

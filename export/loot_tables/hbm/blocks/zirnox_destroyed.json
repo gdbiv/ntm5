@@ -1,0 +1,114 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/zirnox_destroyed",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:concrete_smooth"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:pipe_steel"
+				}
+			]
+		},
+		{
+			"name": "pool2",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:steel_grate"
+				}
+			]
+		},
+		{
+			"name": "pool3",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:debris_metal"
+				}
+			]
+		},
+		{
+			"name": "pool4",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:debris_graphite"
+				}
+			]
+		},
+		{
+			"name": "pool5",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:falloutitem"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,80 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 48.0,
+							"add": false
+						}
+					],
+					"name": "hbm:moon_turf"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 32.0,
+							"add": false
+						}
+					],
+					"name": "hbm:moon_turf"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 16.0,
+							"add": false
+						}
+					],
+					"name": "hbm:moon_turf"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_lithium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_iron"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:crystal_iron"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:crystal_lithium"
+				}
+			]
+		}
+	]
+}

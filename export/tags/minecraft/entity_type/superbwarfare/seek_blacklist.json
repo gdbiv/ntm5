@@ -1,0 +1,21 @@
+[
+	"create:carriage_contraption?",
+	"create:gantry_contraption?",
+	"create:stationary_contraption?",
+	"create:super_glue?",
+	"evilcraft:vengeance_spirit?",
+	"minecraft:area_effect_cloud",
+	"minecraft:armor_stand",
+	"minecraft:experience_orb",
+	"minecraft:falling_block",
+	"minecraft:firework_rocket",
+	"minecraft:glow_item_frame",
+	"minecraft:item",
+	"minecraft:item_display",
+	"minecraft:item_frame",
+	"mts:builder_rendering?",
+	"superbwarfare:c4",
+	"superbwarfare:claymore",
+	"touhou_little_maid:power_point?",
+	"zombiekit:flares?"
+]

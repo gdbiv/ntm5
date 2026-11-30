@@ -1,0 +1,231 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:robes_helmet"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:robes_plate"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:robes_legs"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:robes_boots"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:jackt"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:jackt2"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:gas_mask_m65"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:gas_mask_mono"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:goggles"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:gas_mask_filter"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:flame_opinion"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:flame_conspiracy"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:flame_politics"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 7.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:definitelyfood"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:cigarette"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:armor_polish"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:gun_kit_1"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:rag"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 6.0
+							},
+							"add": false
+						}
+					],
+					"name": "minecraft:paper"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "minecraft:clock"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 5.0
+							},
+							"add": false
+						}
+					],
+					"name": "minecraft:book"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "minecraft:experience_bottle"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:blueprint_folder"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:blueprint_folder_discover"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:ammo_container"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:coin_token"
+				}
+			]
+		}
+	]
+}

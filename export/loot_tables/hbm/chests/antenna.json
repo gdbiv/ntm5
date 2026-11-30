@@ -1,0 +1,232 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:twinkie"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 2.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:ingot_red_copper"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_titanium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:wire_fine_red_copper"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:circuit_vacuum_tube"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:circuit_capacitor"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:battery_redstone"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_iodine"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_bromine"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 8,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:steel_poles"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 8,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:steel_scaffold"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:pole_top"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"name": "hbm:pole_satellite_receiver"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:scrap"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 9,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:dust"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:bottle_opener"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:bottle_nuka"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:bottle_cherry"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stealth_boy"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 15.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:cap_nuka"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bomb_caller_carpet"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:gas_mask_filter"
+				}
+			]
+		}
+	]
+}

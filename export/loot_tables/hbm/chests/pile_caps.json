@@ -1,0 +1,47 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:cap_nuka"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:cap_quantum"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:cap_sparkle"
+				}
+			]
+		}
+	]
+}

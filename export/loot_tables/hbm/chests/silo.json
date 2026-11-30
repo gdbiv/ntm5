@@ -1,0 +1,81 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:missile_generic"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:missile_incendiary"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gas_mask_m65"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:battery_lead"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:designator"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:thruster_small"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:thruster_medium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:fuel_tank_small"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:fuel_tank_medium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bomb_caller_carpet"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bomb_caller_orange"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:bottle_nuka"
+				}
+			]
+		}
+	]
+}

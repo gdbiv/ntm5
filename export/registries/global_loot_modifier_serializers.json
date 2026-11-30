@@ -1,0 +1,4 @@
+{
+	"superbwarfare:superbwarfare_loot_modifier": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"cyber_ware_port:add_item": "com.mojang.serialization.MapCodec$MapCodecCodec"
+}

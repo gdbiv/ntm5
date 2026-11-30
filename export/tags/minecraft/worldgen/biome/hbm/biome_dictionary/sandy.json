@@ -1,0 +1,8 @@
+[
+	"#c:is_badlands?",
+	"#c:is_desert?",
+	"#c:is_sandy?",
+	"#forge:is_desert?",
+	"#forge:is_sandy?",
+	"#minecraft:is_badlands"
+]

@@ -1,0 +1,17 @@
+[
+	"hbm:ore_nether_tungsten",
+	"hbm:ore_tungsten",
+	"hbm:ore_tungsten_deepslate",
+	"ntmspace:ore_tungsten",
+	"ntmspace:ore_tungsten_dres",
+	"ntmspace:ore_tungsten_duna",
+	"ntmspace:ore_tungsten_eve",
+	"ntmspace:ore_tungsten_ike",
+	"ntmspace:ore_tungsten_laythe",
+	"ntmspace:ore_tungsten_minmus",
+	"ntmspace:ore_tungsten_moho",
+	"ntmspace:ore_tungsten_mun",
+	"ntmspace:ore_tungsten_tekto",
+	"superbwarfare:deepslate_scheelite_ore",
+	"superbwarfare:scheelite_ore"
+]

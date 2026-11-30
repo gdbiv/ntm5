@@ -1,0 +1,121 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/ore_cobalt_deepslate",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"conditions": [
+								{
+									"condition": "minecraft:match_tool",
+									"predicate": {
+										"enchantments": [
+											{
+												"enchantment": "minecraft:silk_touch",
+												"levels": {
+													"min": 1
+												}
+											}
+										]
+									}
+								}
+							],
+							"name": "hbm:ore_cobalt_deepslate"
+						},
+						{
+							"type": "minecraft:item",
+							"functions": [
+								{
+									"function": "minecraft:apply_bonus",
+									"enchantment": "minecraft:fortune",
+									"formula": "minecraft:ore_drops"
+								},
+								{
+									"function": "minecraft:explosion_decay"
+								}
+							],
+							"name": "hbm:raw_cobalt"
+						}
+					]
+				}
+			],
+			"conditions": [
+				{
+					"condition": "golemcore:requires",
+					"requires": [
+						"raw_ores"
+					]
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"conditions": [
+								{
+									"condition": "minecraft:match_tool",
+									"predicate": {
+										"enchantments": [
+											{
+												"enchantment": "minecraft:silk_touch",
+												"levels": {
+													"min": 1
+												}
+											}
+										]
+									}
+								}
+							],
+							"name": "hbm:ore_cobalt_deepslate"
+						},
+						{
+							"type": "minecraft:item",
+							"functions": [
+								{
+									"function": "golemcore:set_count",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 4.0,
+										"max": 9.0
+									},
+									"add": false
+								},
+								{
+									"function": "minecraft:apply_bonus",
+									"enchantment": "minecraft:fortune",
+									"formula": "minecraft:ore_drops"
+								},
+								{
+									"function": "minecraft:explosion_decay"
+								}
+							],
+							"name": "hbm:fragment_cobalt"
+						}
+					]
+				}
+			],
+			"conditions": [
+				{
+					"condition": "golemcore:requires",
+					"requires": [
+						"!raw_ores"
+					]
+				}
+			]
+		}
+	]
+}

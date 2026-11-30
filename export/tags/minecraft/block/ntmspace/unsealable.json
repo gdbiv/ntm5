@@ -1,0 +1,6 @@
+[
+	"hbm:machine_diesel",
+	"hbm:machine_difurnace_off",
+	"hbm:machine_furnace_brick_off",
+	"minecraft:furnace"
+]

@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "cyber_ware_port:blocks/blueprint_chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "cyber_ware_port:blueprint_chest"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

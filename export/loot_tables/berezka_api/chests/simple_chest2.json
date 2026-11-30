@@ -1,0 +1,46 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "berezka_api:chests/simple_chest2",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 5.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "minecraft:cobweb"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:carrot"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:bread"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "minecraft:poisonous_potato"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:potato"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 5.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:cobweb"
+				}
+			]
+		}
+	]
+}

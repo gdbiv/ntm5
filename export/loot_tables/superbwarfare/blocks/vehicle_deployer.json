@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "superbwarfare:blocks/vehicle_deployer",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:vehicle_deployer"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

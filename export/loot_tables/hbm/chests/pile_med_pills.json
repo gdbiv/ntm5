@@ -1,0 +1,32 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:radaway"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:radx"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"name": "hbm:iv_blood"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:siox"
+				}
+			]
+		}
+	]
+}

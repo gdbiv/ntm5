@@ -1,0 +1,43 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "ntmspace:blocks/machine_cryo_distill",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:copy_name",
+							"source": "block_entity"
+						},
+						{
+							"function": "minecraft:copy_nbt",
+							"source": "block_entity",
+							"ops": [
+								{
+									"source": "CarriedData",
+									"target": "BlockEntityTag.CarriedData",
+									"op": "replace"
+								}
+							]
+						}
+					],
+					"name": "ntmspace:machine_cryo_distill"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:block_state_property",
+					"block": "ntmspace:machine_cryo_distill",
+					"properties": {
+						"cell": "false"
+					}
+				}
+			]
+		}
+	]
+}

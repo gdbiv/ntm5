@@ -1,0 +1,335 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "superbwarfare:chests/blue_print_epic",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:sentinel_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:bocek_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:rpk_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:vector_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:mk_14_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:m_60_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:svd_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:m_98b_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:awm_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:devotion_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:insidious_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:qbz_191_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:igla_9k38_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"name": "superbwarfare:trachelium_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"name": "superbwarfare:secondary_cataclysm_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"name": "superbwarfare:ql_1031_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "superbwarfare:aa_12_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "superbwarfare:ntw_20_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"name": "superbwarfare:minigun_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"name": "superbwarfare:javelin_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:mk_42_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "superbwarfare:mle_1934_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"name": "superbwarfare:bl_132_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "superbwarfare:hpj_11_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "superbwarfare:annihilator_blueprint"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 2.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 12,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:handgun_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 20,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rifle_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:sniper_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 17,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:shotgun_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 10.0,
+								"max": 24.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:heavy_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:grenade_40mm"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rpg_rocket_tbg"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rpg_rocket_standard"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 6,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:mortar_shell"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:claymore_mine"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:c4_bomb"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 2.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:javelin_missile"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+[
+	"hbm:ore_cobalt",
+	"hbm:ore_cobalt_deepslate",
+	"hbm:ore_fluorite",
+	"hbm:ore_fluorite_deepslate",
+	"hbm:ore_nether_cobalt",
+	"hbm:ore_nether_sulfur",
+	"hbm:ore_niter",
+	"hbm:ore_niter_deepslate",
+	"hbm:ore_sulfur",
+	"hbm:ore_sulfur_deepslate",
+	"minecraft:copper_ore",
+	"minecraft:deepslate_copper_ore",
+	"minecraft:deepslate_lapis_ore",
+	"minecraft:deepslate_redstone_ore",
+	"minecraft:lapis_ore",
+	"minecraft:redstone_ore"
+]

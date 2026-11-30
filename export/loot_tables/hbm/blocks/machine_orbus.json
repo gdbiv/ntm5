@@ -1,0 +1,43 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "hbm:blocks/machine_orbus",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:copy_name",
+							"source": "block_entity"
+						},
+						{
+							"function": "minecraft:copy_nbt",
+							"source": "block_entity",
+							"ops": [
+								{
+									"source": "CarriedData",
+									"target": "BlockEntityTag.CarriedData",
+									"op": "replace"
+								}
+							]
+						}
+					],
+					"name": "hbm:machine_orbus"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:block_state_property",
+					"block": "hbm:machine_orbus",
+					"properties": {
+						"cell": "false"
+					}
+				}
+			]
+		}
+	]
+}

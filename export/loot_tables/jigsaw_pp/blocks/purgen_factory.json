@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "jigsaw_pp:blocks/purgen_factory",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "jigsaw_pp:purgen_factory"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

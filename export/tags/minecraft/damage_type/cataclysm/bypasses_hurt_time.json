@@ -1,0 +1,23 @@
+[
+	"superbwarfare:air_crash",
+	"superbwarfare:burn",
+	"superbwarfare:custom_explosion",
+	"superbwarfare:drone_hit",
+	"superbwarfare:grapeshot_hit",
+	"superbwarfare:gunfire_absolute",
+	"superbwarfare:gunfire_headshot_absolute",
+	"superbwarfare:laser",
+	"superbwarfare:laser_headshot",
+	"superbwarfare:laser_static",
+	"superbwarfare:lunge_mine",
+	"superbwarfare:mine",
+	"superbwarfare:phosphorus_fire",
+	"superbwarfare:projectile_explosion",
+	"superbwarfare:projectile_hit",
+	"superbwarfare:repair_tool",
+	"superbwarfare:shock",
+	"superbwarfare:super_star_hit",
+	"superbwarfare:super_star_slash",
+	"superbwarfare:vehicle_explosion",
+	"superbwarfare:vehicle_strike"
+]

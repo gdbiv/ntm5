@@ -1,0 +1,14 @@
+[
+	"hbm:bullet_explosive",
+	"hbm:explosive",
+	"hbm:nuclear_blast",
+	"hbm:tau_blast",
+	"minecraft:bad_respawn_point",
+	"minecraft:explosion",
+	"minecraft:fireworks",
+	"minecraft:player_explosion",
+	"superbwarfare:ammo_consumption",
+	"superbwarfare:custom_explosion",
+	"superbwarfare:lunge_mine",
+	"superbwarfare:projectile_explosion"
+]

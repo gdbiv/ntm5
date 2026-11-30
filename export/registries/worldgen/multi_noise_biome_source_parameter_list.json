@@ -1,0 +1,5 @@
+{
+	"minecraft:overworld": "net.minecraft.world.level.biome.MultiNoiseBiomeSourceParameterList",
+	"minecraft:nether": "net.minecraft.world.level.biome.MultiNoiseBiomeSourceParameterList",
+	"ntmspace:martian": "net.minecraft.world.level.biome.MultiNoiseBiomeSourceParameterList"
+}

@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "jigsaw_chess:blocks/purgen_elephant",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "jigsaw_chess:purgen_elephant"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

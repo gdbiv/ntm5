@@ -1,0 +1,48 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "hbm:book_of_"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing1"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing2"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing3"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing4"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing5"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing6"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing7"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:stamp_book_printing8"
+				}
+			]
+		}
+	]
+}

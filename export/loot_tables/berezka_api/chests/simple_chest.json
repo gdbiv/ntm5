@@ -1,0 +1,228 @@
+{
+	"pools": [
+		{
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "minecraft:cobweb"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:taser_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:mp_443_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m_1911_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:glock_17_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:marlin_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:glock_18_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:mp_5_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m_870_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:ak_47_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:ak_12_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:hk_416_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m_4_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:qbz_95_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:mosin_nagant_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:sks_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:k_98_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:hunting_rifle_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:rpg_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m_79_blueprint"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m_2_hb_blueprint"
+				}
+			]
+		},
+		{
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "minecraft:cobweb"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:c4_bomb"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:m18_smoke_grenade"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:rgo_grenade"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:hand_grenade"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:claymore_mine"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:tm_62"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:ptkm_1r"
+				}
+			],
+			"functions": [
+				{
+					"function": "minecraft:set_count",
+					"count": {
+						"type": "minecraft:uniform",
+						"min": 1.0,
+						"max": 5.0
+					},
+					"add": false
+				}
+			]
+		},
+		{
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "minecraft:cobweb"
+				},
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 2.0,
+								"max": 7.0
+							},
+							"add": false
+						}
+					],
+					"name": "superbwarfare:rifle_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:handgun_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:shotgun_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:sniper_ammo_box"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:heavy_ammo"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:grenade_40mm"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:taser_electrode"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:rpg_rocket_standard"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:rpg_rocket_tbg"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:lunge_mine"
+				}
+			],
+			"functions": [
+				{
+					"function": "minecraft:set_count",
+					"count": {
+						"type": "minecraft:uniform",
+						"min": 2.0,
+						"max": 6.0
+					},
+					"add": false
+				}
+			]
+		},
+		{
+			"rolls": 5.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:cobweb"
+				}
+			]
+		}
+	]
+}

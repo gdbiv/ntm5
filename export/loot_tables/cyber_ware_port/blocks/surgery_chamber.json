@@ -1,0 +1,31 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "cyber_ware_port:blocks/surgery_chamber",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"conditions": [
+						{
+							"condition": "minecraft:block_state_property",
+							"block": "cyber_ware_port:surgery_chamber",
+							"properties": {
+								"half": "lower"
+							}
+						}
+					],
+					"name": "cyber_ware_port:surgery_chamber"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			]
+		}
+	]
+}

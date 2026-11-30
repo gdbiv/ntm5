@@ -1,0 +1,259 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_aluminium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_iron"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 8,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_titanium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:crystal_tungsten"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_coal"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_uranium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:powder_plutonium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_thorium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_desh_mix"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 7,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_diamond"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 5.0,
+							"add": false
+						}
+					],
+					"name": "minecraft:redstone"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_nitan_mix"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_power"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 5.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_copper"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 3.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_lead"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 15,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:fluorite"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:powder_lapis"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:crystal_aluminium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:crystal_gold"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:crystal_phosphorus"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:gravel_diamond"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:crystal_uranium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:crystal_plutonium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:crystal_trixite"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:crystal_starmetal"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 2.0,
+							"add": false
+						}
+					],
+					"name": "hbm:crystal_lithium"
+				}
+			]
+		}
+	]
+}

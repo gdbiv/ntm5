@@ -1,0 +1,117 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 12.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_m357_sp"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_m357_fmj"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 12.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_m44_sp"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_m44_fmj"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 12.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_p9_sp"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_p9_fmj"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_r762_sp"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 6.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ammo_standard_g12_bp"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:ammo_standard_rocket_he"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:ammo_container"
+				}
+			]
+		}
+	]
+}

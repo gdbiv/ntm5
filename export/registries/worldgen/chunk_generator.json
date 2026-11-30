@@ -1,0 +1,17 @@
+{
+	"ntmspace:minmus": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ae2:spatial_storage": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:tekto": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:laythe": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:dres": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:moho": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"minecraft:flat": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:thatmo": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:orbit": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"minecraft:debug": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:mun": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:ike": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:duna": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"ntmspace:eve": "com.mojang.serialization.MapCodec$MapCodecCodec",
+	"minecraft:noise": "com.mojang.serialization.MapCodec$MapCodecCodec"
+}

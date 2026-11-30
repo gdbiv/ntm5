@@ -1,0 +1,69 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 0.0,
+								"max": 2.0
+							},
+							"add": false
+						},
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 0.0,
+								"max": {
+									"type": "golemcore:looting"
+								}
+							},
+							"add": true
+						}
+					],
+					"name": "minecraft:feather"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"conditions": [
+								{
+									"condition": "minecraft:entity_properties",
+									"predicate": {
+										"flags": {
+											"is_on_fire": true
+										}
+									},
+									"entity": "this"
+								}
+							],
+							"name": "minecraft:cooked_chicken"
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:chicken"
+						}
+					]
+				}
+			]
+		}
+	]
+}

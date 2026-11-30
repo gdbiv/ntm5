@@ -1,0 +1,16 @@
+[
+	"#hbm:biome_dictionary/beach",
+	"#hbm:biome_dictionary/ocean",
+	"minecraft:beach",
+	"minecraft:cold_ocean",
+	"minecraft:deep_cold_ocean",
+	"minecraft:deep_frozen_ocean",
+	"minecraft:deep_lukewarm_ocean",
+	"minecraft:deep_ocean",
+	"minecraft:frozen_ocean",
+	"minecraft:lukewarm_ocean",
+	"minecraft:ocean",
+	"minecraft:snowy_beach",
+	"minecraft:stony_shore",
+	"minecraft:warm_ocean"
+]

@@ -1,0 +1,40 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "superbwarfare:blocks/small_container",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "superbwarfare:small_container"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:survives_explosion"
+				}
+			],
+			"functions": [
+				{
+					"function": "minecraft:copy_nbt",
+					"source": "block_entity",
+					"ops": [
+						{
+							"source": "LootTable",
+							"target": "BlockEntityTag.LootTable",
+							"op": "replace"
+						},
+						{
+							"source": "LootTableSeed",
+							"target": "BlockEntityTag.LootTableSeed",
+							"op": "replace"
+						}
+					]
+				}
+			]
+		}
+	]
+}

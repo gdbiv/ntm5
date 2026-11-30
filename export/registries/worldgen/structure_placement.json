@@ -1,0 +1,7 @@
+{
+	"minecraft:concentric_rings": "net.minecraft.world.level.levelgen.structure.placement.StructurePlacementType$$Lambda$3213/0x0000000800bde000",
+	"the_lost_city:grid_placement": "org.berezka.the_lost_city.structures.PlacementRegistration$$Lambda$20014/0x0000000802ca3010",
+	"berezka_api:berezkas_structure_placement": "org.berezka.berezka_api.Berezka_api$$Lambda$20003/0x0000000802ca7450",
+	"hbm:config_spread": "dev.golem.core.world.Structures$$Lambda$19990/0x0000000802ca5420",
+	"minecraft:random_spread": "net.minecraft.world.level.levelgen.structure.placement.StructurePlacementType$$Lambda$3213/0x0000000800bde000"
+}

@@ -1,0 +1,98 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_u238"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 8.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_pu240"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 4.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_neptunium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_u238"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_dual_u238"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_quad_u238"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bottle_quantum"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gas_mask_m65"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:hazmat_kit"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gas_mask_filter"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:yellow_barrel"
+				}
+			]
+		}
+	]
+}

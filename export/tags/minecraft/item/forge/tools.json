@@ -1,0 +1,18 @@
+[
+	"#forge:tools/bows",
+	"#forge:tools/crossbows",
+	"#forge:tools/fishing_rods",
+	"#forge:tools/melee_weapon",
+	"#forge:tools/melee_weapon",
+	"#forge:tools/mining_tool",
+	"#forge:tools/mining_tool",
+	"#forge:tools/ranged_weapon",
+	"#forge:tools/ranged_weapon",
+	"#forge:tools/shields",
+	"#forge:tools/tridents",
+	"#minecraft:axes",
+	"#minecraft:hoes",
+	"#minecraft:pickaxes",
+	"#minecraft:shovels",
+	"#minecraft:swords"
+]

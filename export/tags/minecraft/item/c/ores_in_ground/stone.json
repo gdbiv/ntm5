@@ -1,0 +1,21 @@
+[
+	"hbm:ore_aluminium",
+	"hbm:ore_asbestos",
+	"hbm:ore_australium",
+	"hbm:ore_beryllium",
+	"hbm:ore_cinnabar",
+	"hbm:ore_cobalt",
+	"hbm:ore_coltan",
+	"hbm:ore_fluorite",
+	"hbm:ore_lead",
+	"hbm:ore_lignite",
+	"hbm:ore_niter",
+	"hbm:ore_rare",
+	"hbm:ore_schrabidium",
+	"hbm:ore_sulfur",
+	"hbm:ore_thorium",
+	"hbm:ore_titanium",
+	"hbm:ore_tungsten",
+	"hbm:ore_uranium",
+	"hbm:ore_uranium_scorched"
+]

@@ -1,0 +1,14 @@
+[
+	"hbm:ore_niter",
+	"hbm:ore_niter_deepslate",
+	"ntmspace:ore_niter",
+	"ntmspace:ore_niter_dres",
+	"ntmspace:ore_niter_duna",
+	"ntmspace:ore_niter_eve",
+	"ntmspace:ore_niter_ike",
+	"ntmspace:ore_niter_laythe",
+	"ntmspace:ore_niter_minmus",
+	"ntmspace:ore_niter_moho",
+	"ntmspace:ore_niter_mun",
+	"ntmspace:ore_niter_tekto"
+]

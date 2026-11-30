@@ -1,0 +1,12 @@
+{
+	"lcmt:snowy": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lostcities:desert": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lcmt:standard": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lcmt:jungle": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lcmt:desert": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lcmt:standard_border": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lostcities:standard_border": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lostcities:standard": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lostcities:outside": "mcjty.lostcities.worldgen.lost.regassets.StyleRE",
+	"lcmt:outside": "mcjty.lostcities.worldgen.lost.regassets.StyleRE"
+}

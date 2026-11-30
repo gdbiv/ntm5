@@ -1,0 +1,18 @@
+{
+	"minecraft:block_predicate_filter": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:random_offset": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:in_square": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:biome": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:heightmap": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:rarity_filter": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:noise_based_count": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:surface_relative_threshold_filter": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"hbm:config": "dev.golem.core.world.Placements$$Lambda$20072/0x0000000802cb1e00",
+	"minecraft:surface_water_depth_filter": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:count_on_every_layer": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:carving_mask": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:height_range": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:noise_threshold_count": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:environment_scan": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800",
+	"minecraft:count": "net.minecraft.world.level.levelgen.placement.PlacementModifierType$$Lambda$3366/0x0000000800c0c800"
+}

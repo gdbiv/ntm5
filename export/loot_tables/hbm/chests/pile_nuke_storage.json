@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 50,
+					"name": "hbm:ammo_standard_nuke_standard"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:ammo_standard_nuke_high"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:ammo_standard_nuke_tots"
+				}
+			]
+		}
+	]
+}

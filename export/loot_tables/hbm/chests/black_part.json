@@ -1,0 +1,38 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 4.0,
+							"add": false
+						}
+					],
+					"name": "hbm:item_secret_selenium_steel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:item_secret_controller"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:item_secret_canister"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:blueprint_folder_secret"
+				}
+			]
+		}
+	]
+}

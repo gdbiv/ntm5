@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "ntmspace:blocks/ore_tekto",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "minecraft:apply_bonus",
+							"enchantment": "minecraft:fortune",
+							"formula": "minecraft:ore_drops"
+						},
+						{
+							"function": "minecraft:explosion_decay"
+						}
+					],
+					"name": "ntmspace:ore_tekto_empty"
+				}
+			]
+		}
+	]
+}

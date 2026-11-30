@@ -1,0 +1,30 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": {
+									"type": "golemcore:looting",
+									"add": 3
+								}
+							},
+							"add": false
+						}
+					],
+					"name": "minecraft:ink_sac"
+				}
+			]
+		}
+	]
+}

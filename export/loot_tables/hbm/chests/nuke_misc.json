@@ -1,0 +1,168 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_u235"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 12.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_pu238"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3.0,
+								"max": 6.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:nugget_ra226"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_u235"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_dual_u235"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_quad_u235"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:rod_zirnox_uranium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "hbm:rod_zirnox_mox_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_zirnox_lithium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_zirnox_thorium_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:rod_dual_thf"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:rod_zirnox_tritium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:rod_zirnox_u233_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:rod_zirnox_u235_fuel"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "hbm:pellet_rtg"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_thorium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_neptunium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_strontium"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:powder_cobalt"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bottle_quantum"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gas_mask_m65"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 2,
+					"name": "hbm:hazmat_kit"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gas_mask_filter"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 1.0,
+								"max": 3.0
+							},
+							"add": false
+						}
+					],
+					"name": "hbm:yellow_barrel"
+				}
+			]
+		}
+	]
+}

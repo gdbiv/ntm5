@@ -1,0 +1,8 @@
+{
+	"superbwarfare:int_list_serializer": "net.minecraft.network.syncher.EntityDataSerializer$1",
+	"superbwarfare:float_list_serializer": "net.minecraft.network.syncher.EntityDataSerializer$1",
+	"superbwarfare:vec3_serializer": "net.minecraft.network.syncher.EntityDataSerializer$1",
+	"superbwarfare:vehicle_gun_data_map_serializer": "net.minecraft.network.syncher.EntityDataSerializer$1",
+	"superbwarfare:short_list_list_serializer": "net.minecraft.network.syncher.EntityDataSerializer$1",
+	"corpse:item_list": "de.maxhenkel.corpse.corelib.dataserializers.DataSerializerItemList$1"
+}

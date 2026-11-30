@@ -1,0 +1,132 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:ballistic_gauntlet"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:armor_polish"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:bandaid"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:serum"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:quartz_plutonium"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:morning_glory"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:spider_milk"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:ink"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:heart_container"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:black_diamond"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:scrumpy"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:wild_p"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:card_aos"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:card_qos"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:starmetal_sword"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:gem_alexandrite"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:crackpipe"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:flask_infusion_shield"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:boxcar"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:book_of_"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:gun_hangman"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:gun_mas36"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:item_secret_folly"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:weapon_mod_special_nickel"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:weapon_mod_special_doubloons"
+				}
+			]
+		}
+	]
+}

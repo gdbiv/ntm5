@@ -1,0 +1,14 @@
+[
+	"hbm:ore_lignite",
+	"hbm:ore_lignite_deepslate",
+	"ntmspace:ore_lignite",
+	"ntmspace:ore_lignite_dres",
+	"ntmspace:ore_lignite_duna",
+	"ntmspace:ore_lignite_eve",
+	"ntmspace:ore_lignite_ike",
+	"ntmspace:ore_lignite_laythe",
+	"ntmspace:ore_lignite_minmus",
+	"ntmspace:ore_lignite_moho",
+	"ntmspace:ore_lignite_mun",
+	"ntmspace:ore_lignite_tekto"
+]

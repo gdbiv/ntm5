@@ -1,0 +1,45 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:bottle_nuka"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 5,
+					"name": "hbm:bottle_cherry"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:bottle_quantum"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:can_bepis"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:can_luna"
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 10,
+					"name": "hbm:can_mug"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "hbm:can_breen"
+				}
+			]
+		}
+	]
+}

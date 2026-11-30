@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "ntmspace:blocks/combat_drop",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 1.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"functions": [
+						{
+							"function": "golemcore:set_count",
+							"count": 16.0,
+							"add": false
+						}
+					],
+					"name": "hbm:ingot_steel"
+				}
+			]
+		}
+	]
+}

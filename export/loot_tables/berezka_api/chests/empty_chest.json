@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:chest",
+	"random_sequence": "berezka_api:chests/empty_chest",
+	"pools": [
+		{
+			"name": "main",
+			"rolls": 5.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 3,
+					"name": "minecraft:cobweb"
+				}
+			]
+		},
+		{
+			"name": "pool1",
+			"rolls": 5.0,
+			"bonus_rolls": 0.0,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:cobweb"
+				}
+			]
+		}
+	]
+}

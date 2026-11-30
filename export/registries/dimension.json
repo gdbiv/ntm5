@@ -1,0 +1,18 @@
+{
+	"lostcities:lostcity": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:duna": "net.minecraft.world.level.dimension.LevelStem",
+	"the_lost_city:lost_city_dimension": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:minmus": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:laythe": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:dres": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:tekto": "net.minecraft.world.level.dimension.LevelStem",
+	"minecraft:overworld": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:orbit": "net.minecraft.world.level.dimension.LevelStem",
+	"minecraft:the_nether": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:moho": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:eve": "net.minecraft.world.level.dimension.LevelStem",
+	"minecraft:the_end": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:ike": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:thatmo": "net.minecraft.world.level.dimension.LevelStem",
+	"ntmspace:mun": "net.minecraft.world.level.dimension.LevelStem"
+}
