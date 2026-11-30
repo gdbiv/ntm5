@@ -1,0 +1,892 @@
+[
+	{
+		"id": "jigsaw_pp",
+		"name": "Jigsaw Things II",
+		"version": "1.0.0",
+		"description": "MISSING DESCRIPTION",
+		"authors": "Tsyganistantsy",
+		"homepage": "https://discord.gg/ufabWE3YvQ",
+		"license": "Academic Free License v3.0"
+	},
+	{
+		"id": "kubejs",
+		"name": "KubeJS",
+		"version": "2001.6.5-build.26",
+		"description": "Customize your modpack or server with JavaScript!",
+		"authors": "LatvianModder",
+		"issue_tracker": "https://kubejs.com/support?source=kubejs&mc=2001&loader=forge",
+		"license": "GNU LGPLv3"
+	},
+	{
+		"id": "almanac",
+		"name": "Almanac",
+		"version": "1.26.11.1",
+		"description": "Loader independent library mod for frikinjay's mods.",
+		"authors": "frikinjay",
+		"license": "LGPL3.0"
+	},
+	{
+		"id": "geckolib",
+		"name": "GeckoLib 4",
+		"version": "4.4.6",
+		"description": "GeckoLib is an animation engine for Minecraft Mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more.",
+		"authors": "Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin",
+		"homepage": "http://geckolib.com/",
+		"issue_tracker": "https://github.com/bernie-g/geckolib/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "playeranimator",
+		"name": "Player Animator",
+		"version": "1.0.2-rc1+1.20",
+		"description": "Look for FabricMC (or QuiltMC) builds...",
+		"authors": "KosmX",
+		"license": "MIT"
+	},
+	{
+		"id": "ponder",
+		"name": "Ponder",
+		"version": "1.0.91",
+		"description": "Visual in-Game Documentation",
+		"authors": "simibubi, Pepper, zelophed",
+		"homepage": "https://github.com/Creators-of-Create/Ponder",
+		"issue_tracker": "https://github.com/Creators-of-Create/Ponder/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "the_lost_city_superb_warfare",
+		"name": "The Lost City Superb Warfare",
+		"version": "1.0.1",
+		"authors": "Berezka",
+		"homepage": "https://discord.gg/uAhSWWyqy3",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "gemrender",
+		"name": "GemRender",
+		"version": "0.1.22",
+		"description": "A GPU-driven model and animation renderer for Minecraft: a glTF 2.0 asset pipeline on top of Flywheel's retained instancing, with skinning evaluated in the vertex shader so animated models stay instanced.",
+		"authors": "MrNorwood",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "rubidium",
+		"name": "Rubidium (Embeddium)",
+		"version": "0.7.1",
+		"description": "Stub, to allow mods detecting Rubidium to function as expected.",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "the_lost_city",
+		"name": "The Lost City",
+		"version": "1.5.2",
+		"authors": "Berezka",
+		"homepage": "https://discord.gg/uAhSWWyqy3",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "controlling",
+		"name": "Controlling",
+		"version": "12.0.2",
+		"description": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+		"authors": "Jaredlll08",
+		"homepage": "https://minecraft.curseforge.com/projects/controlling",
+		"issue_tracker": "https://github.com/jaredlll08/Controlling/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "enhancedvisuals",
+		"name": "EnhancedVisuals",
+		"version": "1.8.35",
+		"description": "Experience realism and extra video effects for your in-game experience.",
+		"authors": "CreativeMD, Sonicjumper",
+		"homepage": "https://modrinth.com/mod/enhancedvisuals",
+		"issue_tracker": "https://github.com/CreativeMD/EnhancedVisuals/issues",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "xaeroworldmap",
+		"name": "Xaero's World Map",
+		"version": "1.47.0",
+		"description": "A self-writing fullscreen map which also works as an add-on to Xaero's Minimap.",
+		"authors": "xaero96",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "modernfix",
+		"name": "ModernFix",
+		"version": "5.28.9+mc1.20.1",
+		"description": "Egregious, yet effective performance improvements for modern Minecraft",
+		"authors": "embeddedt",
+		"homepage": "https://modrinth.com/mod/modernfix",
+		"issue_tracker": "https://github.com/embeddedt/ModernFix/issues",
+		"license": "GNU LGPL 3.0"
+	},
+	{
+		"id": "golemcore",
+		"name": "Golem Core",
+		"version": "1.0.6",
+		"description": "Cross-version, cross-loader compatibility layer. Ships the newest Minecraft API shapes and backports them onto older versions.\n\nCredits: Instancing through GemRender by MrNorwood (optional); Connected textures from HBM's Nuclear Tech Mod 1.7.10.",
+		"authors": "Golem",
+		"homepage": "https://github.com/Warfactory-Official/Golem-Core",
+		"issue_tracker": "https://github.com/Warfactory-Official/Golem-Core/issues",
+		"license": "LGPL-3.0"
+	},
+	{
+		"id": "gore_and_more",
+		"name": "Gore and More",
+		"version": "1.0.0",
+		"description": "MISSING DESCRIPTION",
+		"authors": "matte, MCreator",
+		"homepage": "https://mcreator.net",
+		"license": "Not specified"
+	},
+	{
+		"id": "superbwarfare",
+		"name": "Superb Warfare",
+		"version": "0.8.9.2",
+		"description": "A Warfare Mod",
+		"authors": "Atsuishio, Roki27, Light_Quanta and other contributors",
+		"license": "GNU General Public License v3.0"
+	},
+	{
+		"id": "carryon",
+		"name": "Carry On",
+		"version": "2.1.2.7",
+		"description": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+		"authors": "Tschipp, Purplicious_Cow, cy4n",
+		"homepage": "https://tschipp.ch",
+		"issue_tracker": "https://github.com/Tschipp/CarryOn/issues",
+		"license": "GNU LGPLv3"
+	},
+	{
+		"id": "chat_heads",
+		"name": "Chat Heads",
+		"version": "0.15.7",
+		"description": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+		"authors": "dzwdz, Fourmisain",
+		"issue_tracker": "https://github.com/dzwdz/chat_heads/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "sodiumoptionsapi",
+		"name": "Sodium Options API",
+		"version": "1.0.10",
+		"description": "Cross-platform Sodium config event API for Sodium 1.21 and Embeddium 1.20",
+		"authors": "toni",
+		"homepage": "https://github.com/txnimc/SodiumOptionsAPI/",
+		"issue_tracker": "https://github.com/txnimc/SodiumOptionsAPI/issues",
+		"license": "LGPLv3"
+	},
+	{
+		"id": "cloth_config",
+		"name": "Cloth Config v10 API",
+		"version": "11.1.106",
+		"description": "An API for config screens.",
+		"issue_tracker": "https://github.com/architectury/ClothConfig/issues/",
+		"license": "GNU LGPLv3"
+	},
+	{
+		"id": "placeablemaxwell",
+		"name": "Maxwell the placeable cat",
+		"version": "2.1.2",
+		"description": "Adds Maxwell the placeable cat.",
+		"authors": "Flowyan",
+		"homepage": "https://github.com/flowyan/PlaceableMaxwell",
+		"issue_tracker": "https://github.com/flowyan/PlaceableMaxwell/issues",
+		"license": "CC BY 4.0"
+	},
+	{
+		"id": "leavesbegone",
+		"name": "Leaves Be Gone",
+		"version": "8.0.0",
+		"description": "Quick leaf decay from cutting down trees. Built for great performance and mod compat!",
+		"authors": "Fuzs",
+		"homepage": "https://github.com/Fuzss/leavesbegone",
+		"issue_tracker": "https://github.com/Fuzss/leavesbegone/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "sodiumdynamiclights",
+		"name": "Sodium Dynamic Lights",
+		"version": "1.0.9",
+		"description": "Fork of LambDynLights to work with Sodium on Neoforge 1.21+",
+		"authors": "toni, LambdAurora",
+		"homepage": "https://github.com/txnimc/SodiumDynamicLights/",
+		"issue_tracker": "https://github.com/txnimc/SodiumDynamicLights/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "ok_zoomer",
+		"name": "Ok Zoomer",
+		"version": "5.4.0-beta.9",
+		"description": "A zoom mod that is powerful, lean, and pretty customizable. The zoom is yours!",
+		"authors": "Ennui Langeweile and Up",
+		"homepage": "https://modrinth.com/mod/aXf2OSFU",
+		"issue_tracker": "https://github.com/Up-Mods/OkZoomer/issues",
+		"license": "All rights reserved"
+	},
+	{
+		"id": "geophilic",
+		"name": "Geophilic",
+		"version": "3.7",
+		"description": "A subtle-ish overhaul of vanilla Overworld biomes.",
+		"authors": "bebebea_loste",
+		"homepage": "https://modrinth.com/datapack/geophilic",
+		"license": "ARR"
+	},
+	{
+		"id": "embeddium",
+		"name": "Embeddium",
+		"version": "0.3.31+mc1.20.1",
+		"description": "Embeddium is a fork of Rubidium, a fork of Sodium with patches for Forge",
+		"authors": "embeddedt",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "corpse",
+		"name": "Corpse",
+		"version": "1.20.1-1.0.23",
+		"description": "This mod brings a corpse into the game.\nIt will spawn upon your death containing all items that you had in your inventory.",
+		"authors": "Max Henkel",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/corpse",
+		"issue_tracker": "https://github.com/henkelmax/corpse/issues",
+		"license": "All rights reserved"
+	},
+	{
+		"id": "tenshilib",
+		"name": "TenshiLib",
+		"version": "1.20.1-1.7.6",
+		"description": "Core and library mod for most of my mods. Contains useful hooks and functions",
+		"authors": "Flemmli97",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/tenshilib",
+		"issue_tracker": "https://github.com/Flemmli97/TenshiLib/issues",
+		"license": "All rights reserved"
+	},
+	{
+		"id": "ambientsounds",
+		"name": "AmbientSounds",
+		"version": "6.3.11",
+		"description": "Expands minecraft's ambient sounds.",
+		"authors": "CreativeMD",
+		"homepage": "https://modrinth.com/mod/ambientsounds",
+		"issue_tracker": "https://github.com/CreativeMD/AmbientSounds/issues",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "amplified_nether",
+		"name": "Amplified Nether",
+		"version": "1.2.15",
+		"description": "The nether explorer's simple dream: doubled height and amplified terrain. What more is needed?",
+		"authors": "Stardust Labs",
+		"homepage": "https://www.stardustlabs.net/",
+		"issue_tracker": "https://github.com/Stardust-Labs-MC/Amplified-Nether/issues",
+		"license": "Stardust Labs License"
+	},
+	{
+		"id": "lycanitesmobs",
+		"name": "Lycanites Mobs",
+		"version": "0.1.1-alpha",
+		"description": "This mod adds many new mobs to specific biomes, dimensions and more. These mobs range from peaceful Makas, farmable mammal-like reptiles with massive sails (watch out for the alphas) to horrific Grues that are made of the very shadows themselves! Expect to see angry elementals such as Cinders spawning from large fires or Spriggans from tall grass and crops!",
+		"authors": "Lycanite (Richard Nicholson), Liopyu",
+		"homepage": "https://lycanitesmobs.com",
+		"issue_tracker": "https://gitlab.com/Lycanite/LycanitesMobs/issues",
+		"license": "GNU GPL"
+	},
+	{
+		"id": "spark",
+		"name": "spark",
+		"version": "1.10.53",
+		"description": "spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies.",
+		"license": "GPLv3"
+	},
+	{
+		"id": "modelfix",
+		"name": "Model Gap Fix",
+		"version": "1.15",
+		"description": "Fixes those annoying gaps that appear in item and block models",
+		"authors": "MehVahdJukaar",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/model-gap-fix",
+		"license": "GPL-3"
+	},
+	{
+		"id": "curios",
+		"name": "Curios API",
+		"version": "5.14.1+1.20.1",
+		"description": "A flexible and expandable accessory/equipment API for users and developers.",
+		"authors": "C4",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/curios",
+		"issue_tracker": "https://github.com/TheIllusiveC4/Curios/issues",
+		"license": "LGPL-3.0-or-later"
+	},
+	{
+		"id": "simplebedrockmodel",
+		"name": "SimpleBedrockModel",
+		"version": "2.5.1-forge-mc1.20.1",
+		"description": "A library for loading Minecraft Bedrock Edition entity models and animation",
+		"authors": "[TartaricAcid, MaydayMemory, MoePus, Hidomatn, xjqsh]",
+		"license": "LGPL-3.0"
+	},
+	{
+		"id": "oculus",
+		"name": "Oculus",
+		"version": "1.8.0",
+		"description": "Unofficial Fork of \"Iris\", made to work with FML",
+		"authors": "NanoLive, dima_dencep, coderbot, IMS212, Justsnoopy30, FoundationGames",
+		"homepage": "https://curseforge.com/minecraft/mc-mods/oculus",
+		"issue_tracker": "https://github.com/Asek3/Oculus/issues",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "searchables",
+		"name": "Searchables",
+		"version": "1.0.3",
+		"description": "A library mod to facilitate adding search bars with auto complete and search types.",
+		"authors": "Jaredlll08",
+		"homepage": "https://minecraft.curseforge.com/projects/searchables",
+		"issue_tracker": "https://github.com/jaredlll08/searchables/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "lostcities",
+		"name": "LostCities",
+		"version": "1.20-7.5.9",
+		"description": "Generate cities all over the world",
+		"issue_tracker": "http://github.com/McJtyMods/LostCities/issues",
+		"license": "MIT License https://github.com/McJtyMods/LostCities/blob/1.16/LICENCE"
+	},
+	{
+		"id": "elevatorid",
+		"name": "Elevator Mod",
+		"version": "1.20.1-1.9.2-forge",
+		"description": "Simple port of the elevator from OpenBlocks to 1.8+",
+		"authors": "VsnGamer",
+		"homepage": "https://minecraft.curseforge.com/projects/openblocks-elevator/",
+		"issue_tracker": "https://github.com/VsnGamer/ElevatorMod/issues/",
+		"license": "MIT"
+	},
+	{
+		"id": "effortless",
+		"name": "Effortless Structure",
+		"version": "3.4.0",
+		"description": "It just saves your time.",
+		"authors": "Huskcasaca",
+		"homepage": "https://modrinth.com/mod/effortless",
+		"issue_tracker": "https://github.com/huskcasaca/effortless/issues",
+		"license": "LGPLv3"
+	},
+	{
+		"id": "ntmspace",
+		"name": "NTM: Space",
+		"version": "1.0.3",
+		"description": "Space travel, planets and progression for NTM - Continuum.\n\nCredits: JamesH2, MellowArpeggiation and the NTM: Space team; HbMinecraft and the HBM's Nuclear Tech Mod 1.7.10 team",
+		"authors": "Golem",
+		"homepage": "https://github.com/Warfactory-Official/NTM-Continuum-Space",
+		"issue_tracker": "https://github.com/Warfactory-Official/NTM-Continuum-Space/issues",
+		"license": "LGPL-3.0"
+	},
+	{
+		"id": "inventoryprofilesnext",
+		"name": "Inventory Profiles Next",
+		"version": "1.10.20",
+		"description": "Take controll over you inventory",
+		"authors": "blackd/mirinimi",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next",
+		"issue_tracker": "https://github.com/blackd/Inventory-Profiles/issues",
+		"license": "AGPL-3"
+	},
+	{
+		"id": "architectury",
+		"name": "Architectury",
+		"version": "9.2.14",
+		"description": "A intermediary api aimed to ease developing multiplatform mods.",
+		"authors": "shedaniel",
+		"issue_tracker": "https://github.com/shedaniel/architectury/issues",
+		"license": "GNU LGPLv3"
+	},
+	{
+		"id": "lcmt",
+		"name": "Lost Cities Modern Tweaks (Lights Off Edition)",
+		"version": "1.1.2",
+		"description": "Various tweaks to the default lost cities generation using newer Minecraft features.\n\nThis specific edition has light sources in buildings removed.",
+		"authors": "morriswmz",
+		"license": "MIT"
+	},
+	{
+		"id": "transition",
+		"name": "TRansition",
+		"version": "1.0.28",
+		"description": "Library to transition between Modloaders and Minecraft versions",
+		"authors": "tr7zw",
+		"homepage": "https://github.com/tr7zw/TRansition",
+		"issue_tracker": "https://github.com/tr7zw/TRansition/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "dynamic_fps",
+		"name": "Dynamic FPS",
+		"version": "3.11.4",
+		"description": "Reduce resource usage while Minecraft is in the background or idle.",
+		"authors": "juliand665 & LostLuma",
+		"homepage": "https://dapprgames.com/mods",
+		"issue_tracker": "https://github.com/juliand665/Dynamic-FPS/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "letmedespawn",
+		"name": "LetMeDespawn",
+		"version": "1.26.11.1",
+		"description": "Tweaks mob despawn rules to prevent accidental persistent mobs to increase performance.",
+		"authors": "frikinjay",
+		"license": "LGPL3.0"
+	},
+	{
+		"id": "yeetusexperimentus",
+		"name": "Yeetus Experimentus",
+		"version": "2.3.0-build.4+mc1.20.1",
+		"description": "Disables the Experimental Settings popup, which appears when you create or load world.",
+		"authors": "Sunekaer",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "mezz_config",
+		"name": "MezzConfig",
+		"version": "0.7.1",
+		"description": "Lightweight client and server-authoritative config support for Minecraft mods.",
+		"authors": "mezz",
+		"homepage": "https://github.com/mezz/MezzConfig",
+		"issue_tracker": "https://github.com/mezz/MezzConfig/issues?q=is%3Aissue",
+		"license": "The MIT License (MIT)"
+	},
+	{
+		"id": "radium",
+		"name": "Radium",
+		"version": "0.12.4+git.26c9d8e",
+		"description": "A Forge port of mod designed to improve the general performance of Minecraft without breaking things",
+		"authors": "dima_dencep, NanoLive",
+		"homepage": "https://curseforge.com/minecraft/mc-mods/radium-reforged",
+		"issue_tracker": "https://github.com/Reforged-Hub/radium-upstream/issues",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "rhino",
+		"name": "Rhino",
+		"version": "2001.2.3-build.10",
+		"description": "A fork of Mozilla's Rhino library, modified for use in mods",
+		"authors": "latvian.dev, Mozilla",
+		"issue_tracker": "https://github.com/KubeJS-Mods/Rhino/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "dungeonconfig",
+		"name": "Dungeon Config",
+		"version": "1.26.11.1",
+		"description": "A Minecraft Dungeons styled config library: JSON5 configs in config/<modid>, a settings screen with backgrounds and music, and server synced settings.",
+		"authors": "frikinjay",
+		"issue_tracker": "https://github.com/frikinjay/dungeonconfig/issues",
+		"license": "LGPL3.0"
+	},
+	{
+		"id": "mr_better_trees",
+		"name": "Better Trees",
+		"version": "1.8",
+		"description": "Vanilla style improvements for overworld trees.",
+		"authors": "EMD123",
+		"homepage": "https://modrinth.com/datapack/better-trees",
+		"issue_tracker": "https://www.planetminecraft.com/data-pack/better-trees-4969464/",
+		"license": "Apache-2.0"
+	},
+	{
+		"id": "jei",
+		"name": "Just Enough Items",
+		"version": "15.75.0.244",
+		"description": "JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance.",
+		"authors": "mezz",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/jei",
+		"issue_tracker": "https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue",
+		"license": "The MIT License (MIT)"
+	},
+	{
+		"id": "ae2",
+		"name": "Applied Energistics 2",
+		"version": "15.4.12",
+		"description": "A Mod about Matter, Energy and using them to conquer the world..",
+		"issue_tracker": "https://github.com/AppliedEnergistics/Applied-Energistics-2/issues",
+		"license": "See GitHub repository for details"
+	},
+	{
+		"id": "xaerolib",
+		"name": "XaeroLib",
+		"version": "1.7.3",
+		"description": "A library containing shared code for Xaero's Minimap and World Map.",
+		"authors": "xaero96",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "trender",
+		"name": "TRender",
+		"version": "1.0.17",
+		"description": "Multi version rendering library based on CottonMC LibGui",
+		"authors": "tr7zw",
+		"homepage": "https://github.com/tr7zw/TRender",
+		"issue_tracker": "https://github.com/tr7zw/TRender/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "clumps",
+		"name": "Clumps",
+		"version": "12.0.0.4",
+		"description": "Clumps xp orbs together.",
+		"authors": "Jaredlll08",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+		"issue_tracker": "https://github.com/jaredlll08/Clumps/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "jigsaw_chess",
+		"name": "Jigsaw Chess",
+		"version": "1.0.0",
+		"description": "Play chess in minecraft with your fauvorite characters as figures",
+		"authors": "Svineld",
+		"homepage": "https://no-synchro-swim.nethouse.ru",
+		"license": "Academic Free License v3.0"
+	},
+	{
+		"id": "berezka_api",
+		"name": "Berezka API",
+		"version": "1.2.9.8",
+		"authors": "Berezka",
+		"homepage": "https://discord.gg/uAhSWWyqy3",
+		"issue_tracker": "https://discord.gg/uAhSWWyqy3",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "combatnouveau",
+		"name": "Combat Nouveau",
+		"version": "8.0.5",
+		"description": "The future of Minecraft combat has arrived! Many tweaks to make your experience more enjoyable.",
+		"authors": "Fuzs",
+		"homepage": "https://github.com/Fuzss/combatnouveau",
+		"issue_tracker": "https://github.com/Fuzss/combatnouveau/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "guideme",
+		"name": "GuideME",
+		"version": "20.1.15",
+		"description": "GuideME offers the foundation for your mods or modpacks guidebook.",
+		"homepage": "https://github.com/AppliedEnergistics/GuideME/",
+		"license": "See GitHub repository for details"
+	},
+	{
+		"id": "sporesrp",
+		"name": "Spore:SRP!",
+		"version": "1.11.2",
+		"description": "Spore:SRP!\nThis mod introduces several new mechanics to Fungal Infection: Spore,drawing inspiration from SRP while also featuring original designs,all aimed at ramping up the survival challenge.",
+		"authors": "maha_fish",
+		"license": "All rights reserved"
+	},
+	{
+		"id": "distanthorizons",
+		"name": "Distant Horizons",
+		"version": "3.3.3",
+		"description": "This mod generates and renders simplified terrain beyond the normal view distance at a low performance cost. Allowing you to see much farther without turning your game into a slideshow.",
+		"authors": "[James Seibel, Leonardo Amato, Cola, coolGi, Ran, Leetom, pshsh, Karnatour]",
+		"homepage": "https://modrinth.com/mod/distanthorizons",
+		"issue_tracker": "https://gitlab.com/distant-horizons-team/distant-horizons/-/issues",
+		"license": "LGPL"
+	},
+	{
+		"id": "wrench_wrapper_backend",
+		"name": "Wrench Wrapper (Backend)",
+		"version": "0.8.1",
+		"description": "A handy wrapper for your Quilt Config!",
+		"authors": "Ennui Langeweile",
+		"license": "MIT"
+	},
+	{
+		"id": "memoryleakfix",
+		"name": "Memory Leak Fix",
+		"version": "1.1.5",
+		"description": "A mod which fixes multiple memory leaks, both client-side & server-side",
+		"authors": "FX - PR0CESS",
+		"issue_tracker": "https://github.com/fxmorin/memoryleakfix/issues",
+		"license": "LGPL-2.1-only"
+	},
+	{
+		"id": "hbm",
+		"name": "NTM - Continuum",
+		"version": "1.0.6",
+		"description": "HBM's Nuclear Tech Mod.\n\nCredits: HbMinecraft and the HBM's Nuclear Tech Mod 1.7.10 team, NTM Community Edition, NTM Reloaded, NTM NEXT",
+		"authors": "Golem",
+		"homepage": "https://github.com/Warfactory-Official/NTM-Continuum",
+		"issue_tracker": "https://github.com/Warfactory-Official/NTM-Continuum/issues",
+		"license": "LGPL-3.0"
+	},
+	{
+		"id": "puzzlesaccessapi",
+		"name": "Puzzles Access Api",
+		"version": "20.1.1",
+		"description": "A small collection of a few vanilla classes made extensible via access wideners.",
+		"authors": "Fuzs",
+		"homepage": "https://github.com/Fuzss/puzzlesaccessapi",
+		"issue_tracker": "https://github.com/Fuzss/puzzlesaccessapi/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "forge",
+		"name": "Forge",
+		"version": "47.4.29",
+		"description": "Forge, a broad compatibility API.",
+		"authors": "LexManos,cpw",
+		"homepage": "https://minecraftforge.net/",
+		"issue_tracker": "https://minecraftforge.net/",
+		"license": "LGPL v2.1"
+	},
+	{
+		"id": "fasterladderclimbing",
+		"name": "Faster Ladder Climbing",
+		"version": "0.2.10",
+		"description": "Climb Ladders Faster",
+		"authors": "JaSpr, forkbomb_",
+		"issue_tracker": "https://github.com/arollyson/FasterLadderClimbing/issues",
+		"license": "CC-BY-NC-SA 3.0"
+	},
+	{
+		"id": "minecraft",
+		"name": "Minecraft",
+		"version": "1.20.1",
+		"description": "Minecraft, decompiled and deobfuscated with MCP technology",
+		"authors": "MCP: Searge,ProfMobius,IngisKahn,Fesh0r,ZeuX,R4wk,LexManos,Bspkrs",
+		"license": "Mojang Studios, All Rights Reserved"
+	},
+	{
+		"id": "libipn",
+		"name": "libIPN",
+		"version": "4.0.2",
+		"description": "Take controll over you inventory",
+		"authors": "blackd/mirinimi",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next",
+		"issue_tracker": "https://github.com/blackd/Inventory-Profiles/issues",
+		"license": "AGPL-3"
+	},
+	{
+		"id": "fabric_api_base",
+		"name": "Fabric API Base",
+		"version": "0.4.31+ef105b4977",
+		"description": "Contains the essentials for Fabric API modules.",
+		"authors": "FabricMC",
+		"license": "Apache-2.0"
+	},
+	{
+		"id": "mousetweaks",
+		"name": "Mouse Tweaks",
+		"version": "2.25.1",
+		"description": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+		"authors": "Ivan Molodetskikh (YaLTeR)",
+		"homepage": "https://minecraft.curseforge.com/projects/mouse-tweaks",
+		"issue_tracker": "https://github.com/YaLTeR/MouseTweaks/issues",
+		"license": "BSD-3-Clause"
+	},
+	{
+		"id": "wildfire_gender",
+		"name": "Wildfire's Female Gender Mod",
+		"version": "1.20.1-3.0.1",
+		"description": "Allows players to choose what gender they want to be.",
+		"authors": "WildfireRomeo",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/female-gender-forge",
+		"issue_tracker": "https://github.com/WildfireRomeo/WildfireFemaleGenderMod/issues",
+		"license": "LGPLv3"
+	},
+	{
+		"id": "punchy",
+		"name": "Punchy",
+		"version": "3.2b",
+		"description": "First-person animations. Special thanks to Godku for the support.",
+		"authors": "Punchy",
+		"license": "ARR"
+	},
+	{
+		"id": "visual_keybinder",
+		"name": "Raw's Visual Keybinder",
+		"version": "1.20.1 - 0.1.12",
+		"description": "Alternative keybinding screen.\nProvides an extra screen for keybinding for easier keybinding management. Visualise your keyboard and mouse to easily see which buttons are available, which buttons have conflicts and which bindings are on a certain key or button.",
+		"authors": "rawlxxxviii",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "nochatreports",
+		"name": "No Chat Reports",
+		"version": "1.20.1-v2.2.6",
+		"description": "Strips cryptographic signatures from player messages, making it impossible to track and associate them with your Mojang/Microsoft account, as well as use Player Chat Reporting feature.",
+		"authors": "Aizistral",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/no-chat-reports",
+		"issue_tracker": "https://github.com/Aizistral-Studios/No-Chat-Reports/issues",
+		"license": "WTFPL"
+	},
+	{
+		"id": "jade",
+		"name": "Jade",
+		"version": "11.13.3+forge",
+		"description": "Minecraft mod shows what you are looking at. (Hwyla fork)",
+		"authors": "Snownee",
+		"homepage": "https://minecraft.curseforge.com/projects/jade",
+		"license": "CC BY-NC-SA 4.0"
+	},
+	{
+		"id": "creativecore",
+		"name": "CreativeCore",
+		"version": "2.12.42",
+		"description": "A simple but powerful coremod.",
+		"authors": "CreativeMD",
+		"homepage": "https://modrinth.com/mod/creativecore",
+		"issue_tracker": "https://github.com/CreativeMD/CreativeCore/issues",
+		"license": "LGPL-3.0-only"
+	},
+	{
+		"id": "wrench_wrapper",
+		"name": "Wrench Wrapper",
+		"version": "0.8.1",
+		"description": "A handy wrapper for your Quilt Config!",
+		"authors": "Ennui Langeweile",
+		"license": "MIT"
+	},
+	{
+		"id": "kotlinforforge",
+		"name": "Kotlin For Forge",
+		"version": "4.13.0",
+		"description": "Makes Kotlin forge-friendly",
+		"authors": "thedarkcolour",
+		"license": "LGPL"
+	},
+	{
+		"id": "flywheel",
+		"name": "Flywheel",
+		"version": "1.0.6-281",
+		"description": "An overhauled entity and block entity rendering API.",
+		"authors": "Jozufozu, PepperCode1",
+		"homepage": "https://github.com/Engine-Room/Flywheel",
+		"issue_tracker": "https://github.com/Engine-Room/Flywheel/issues",
+		"license": "MIT"
+	},
+	{
+		"id": "curvy_pipes",
+		"name": "Curvy Pipes",
+		"version": "1.15.8",
+		"description": "This mod adds curvy pipes to Minecraft, with a powerful editing system that allows you to create a network of curves and branches. Pipes from this mod aren't block-based: you can fit multiple pipes within the same block space, or even share space with other mods' blocks.",
+		"authors": "cyb0124",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "xaerominimap",
+		"name": "Xaero's Minimap",
+		"version": "26.6.0",
+		"description": "The most vanilla-looking minimap for Minecraft.",
+		"authors": "xaero96",
+		"issue_tracker": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/issues",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "entityculling",
+		"name": "EntityCulling",
+		"version": "1.12.2",
+		"description": "This mod uses async path-tracing to hide Tiles/Entities that are not visible.",
+		"authors": "tr7zw",
+		"homepage": "https://modrinth.com/mod/entityculling",
+		"issue_tracker": "https://github.com/tr7zw/EntityCulling/issues",
+		"license": "tr7zw Protective License"
+	},
+	{
+		"id": "immediatelyfast",
+		"name": "ImmediatelyFast",
+		"version": "1.5.5+1.20.4",
+		"description": "Speed up and optimize immediate mode rendering in Minecraft",
+		"authors": "RK_01",
+		"homepage": "https://github.com/RaphiMC/ImmediatelyFast",
+		"issue_tracker": "https://github.com/RaphiMC/ImmediatelyFast/issues",
+		"license": "LGPL-3.0-or-later"
+	},
+	{
+		"id": "cyber_ware_port",
+		"name": "CyberWare 1.20.1 Port",
+		"version": "1.20.1-1.7.0",
+		"description": "Augmentation in Minecraft.",
+		"authors": "maxwell",
+		"license": "MIT"
+	},
+	{
+		"id": "appleskin",
+		"name": "AppleSkin",
+		"version": "2.5.1+mc1.20.1",
+		"description": "Adds various food-related HUD improvements",
+		"authors": "squeek",
+		"homepage": "https://github.com/squeek502/AppleSkin",
+		"issue_tracker": "https://github.com/squeek502/AppleSkin",
+		"license": "The Unlicense"
+	},
+	{
+		"id": "spore",
+		"name": "Spore",
+		"version": "2.2.0j",
+		"description": "Tasty Fungy",
+		"authors": "Harbinger",
+		"license": "All Rights Reserved"
+	},
+	{
+		"id": "lootr",
+		"name": "Lootr",
+		"version": "0.7.35.94",
+		"description": "Makes loot chest loot per-user.",
+		"authors": "Noobanidus",
+		"homepage": "https://minecraft.curseforge.com/projects/lootr",
+		"issue_tracker": "https://github.com/noobanidus/Lootr/issues",
+		"license": "https://github.com/noobanidus/Lootr/blob/1.16/LICENSE"
+	},
+	{
+		"id": "ferritecore",
+		"name": "Ferrite Core",
+		"version": "6.0.1",
+		"description": "Reduces memory usage.",
+		"authors": "malte0811",
+		"license": "MIT"
+	},
+	{
+		"id": "puzzleslib",
+		"name": "Puzzles Lib",
+		"version": "8.1.36",
+		"description": "Why's it called Puzzles you ask? That's the puzzle!",
+		"authors": "Fuzs",
+		"homepage": "https://github.com/Fuzss/puzzles-lib",
+		"issue_tracker": "https://github.com/Fuzss/puzzles-lib/issues",
+		"license": "MPL-2.0"
+	},
+	{
+		"id": "packetfixer",
+		"name": "PacketFixer",
+		"version": "3.3.2",
+		"description": "A simple mod to solve various problems with packets.",
+		"authors": "TonimatasDEV",
+		"issue_tracker": "https://github.com/TonimatasDEV/PacketFixer",
+		"license": "MIT"
+	},
+	{
+		"id": "improvedmobs",
+		"name": "Improved Mobs Mod",
+		"version": "1.20.1-1.13.7",
+		"description": "Improved AI and customizations for mobs.",
+		"authors": "Flemmli97",
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/improved-mobs",
+		"issue_tracker": "https://github.com/Flemmli97/ImprovedMobs/issues",
+		"license": "All rights reserved"
+	},
+	{
+		"id": "skinrestorer",
+		"name": "SkinRestorer",
+		"version": "2.11.1+1.20-forge",
+		"description": "A server-side mod for managing skins.",
+		"authors": "Lionarius",
+		"homepage": "https://modrinth.com/mod/skinrestorer",
+		"issue_tracker": "https://github.com/Suiranoil/SkinRestorer/issues",
+		"license": "MIT"
+	}
+]
